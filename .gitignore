@@ -1,0 +1,19 @@
+# Data directories (large, not tracked)
+originals/
+processed/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+
+# uv
+.python-version
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db

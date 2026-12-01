@@ -1,0 +1,38 @@
+[project]
+name = "reunification-hpc"
+version = "0.1.0"
+description = "HPC pipeline: scan collections, parse indexes, build unified manifest"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0",
+    "pyarrow>=14.0",
+    "pillow>=9.0",
+    "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+clip = [
+    "open-clip-torch>=3.3.0",
+    "faiss-cpu>=1.7.0",
+    "torch>=2.0.0",
+    "matplotlib>=3.7",
+]
+clip-gpu = [
+    "open-clip-torch>=3.3.0",
+    "faiss-gpu>=1.7.0",
+    "torch>=2.0.0",
+    "matplotlib>=3.7",
+]
+ocr = [
+    "olmocr>=0.4.0",
+    "transformers>=4.40.0",
+    "torch>=2.0.0",
+    "pypdf>=3.0",
+]
+dev = [
+    "pytest>=7.0",
+    "ruff>=0.4",
+]
+
+[tool.ruff]
+line-length = 100
